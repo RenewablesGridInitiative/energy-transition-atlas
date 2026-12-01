@@ -66,7 +66,7 @@
       {
         "name": "PANORAMA",
         "url": "https://panorama.solutions/en",
-        "desc": "PANORAMA Ã¢ÂÂÃÂ Solutions for a Healthy PlanetÃÂ is a global knowledge partnership initiative jointly led by IUCN and GIZ, on behalf of a network of international organisations, including UNDP. It is committed to documenting and sharing field-tested practices in biodiversity conservation and sustainable development, facilitating knowledge exchange and learning, and supporting their wider adaptation and replication.",
+        "desc": "PANORAMA ÃÂ¢ÃÂÃÂÃÂÃÂ Solutions for a Healthy PlanetÃÂÃÂ is a global knowledge partnership initiative jointly led by IUCN and GIZ, on behalf of a network of international organisations, including UNDP. It is committed to documenting and sharing field-tested practices in biodiversity conservation and sustainable development, facilitating knowledge exchange and learning, and supporting their wider adaptation and replication.",
         "color": "border-l-emerald-500"
       }
     ]
@@ -142,7 +142,7 @@
     "heroSubtitle": "Your hub to explore proven practices for developing electricity grids, decarbonising energy, and strengthening nature and communities - shared by a growing network of partners",
     "heroCounters": [
       {
-        "value": "388",
+        "value": "414",
         "label": "Good Practices"
       },
       {
@@ -150,7 +150,7 @@
         "label": "Organisations featured"
       },
       {
-        "value": "57",
+        "value": "58",
         "label": "Countries represented"
       }
     ],
